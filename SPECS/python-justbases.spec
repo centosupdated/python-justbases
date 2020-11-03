@@ -8,11 +8,11 @@
 %endif
 
 Name:       python-%{srcname}
-Version:    0.9
-Release:    6%{?dist}
+Version:    0.14
+Release:    4%{?dist}
 Summary:    A small library for precise conversion between arbitrary bases
 
-License:    GPLv2+
+License:    LGPLv2+
 URL:        http://pypi.python.org/pypi/justbases
 Source0:    https://pypi.io/packages/source/j/%{srcname}/%{srcname}-%{version}.tar.gz
 
@@ -82,6 +82,10 @@ rm -rf justbases.egg-info
 %{python3_sitelib}/justbases-%{version}-*.egg-info
 
 %changelog
+* Tue May 26 2020  Dennis Keefe <dkeefe@redhat.com> - 0.14-4
+- Update to 0.14
+- Resolves: rhbz#1824230 
+
 * Sun Jun 10 2018 Charalampos Stratakis <cstratak@redhat.com> - 0.9-6
 - Conditionalize the python2 subpackage
 
